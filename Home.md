@@ -2,7 +2,7 @@ Welcome to the Alarmin wiki!
 
 #Setup
 ##Adding a new alarm
-The various settings are explained below.
+The various settings are explained below. [For an info-graphic, click here.](https://github.com/Tertiush/Alarmin-Android-App/wiki/Adding-an-alarm-(info-graphic))
 
 ###Name
 Any name you would like to call the alarm
