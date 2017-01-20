@@ -1,0 +1,1 @@
+![Info graphic](https://github.com/Tertiush/Alarmin-Android-App/blob/master/ManageAlarms.png)
