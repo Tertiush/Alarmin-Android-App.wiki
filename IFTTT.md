@@ -2,7 +2,7 @@
 The IFTTT (If-This-Then-That) service enables integration of your Paradox alarm with other services. Navigate to https://ifttt.com to explore the options. Alarmin only supports integration of push events to IFTTT, so you cannot have the IFTTT service control your alarm.
 
 # Setup
-Register at ifttt.com as a new user. Alarmin uses the "Maker WebHooks" channel. Once registered at ifttt.com, search for the "Maker WebHooks" channel. Then open it and click on "settings". There you will find your own personal URL - this is unique to you so do not share it with others. The URL will look something like: **maker.ifttt.com/use/ddEh26SaapFwDFF-se0cd_**
+Register at ifttt.com as a new user. Alarmin uses the "Maker WebHooks" channel. Once registered at ifttt.com, search for the "Maker WebHooks" channel and add/connect it to your account. Then open it and click on "settings". There you will find your own personal URL - this is unique to you so do not share it with others. The URL will look something like: **maker.ifttt.com/use/ddEh26SaapFwDFF-se0cd_**
 
 The numbers to the end is called your "Maker Key". Alarmin requires this key to integrate with your IFTTT profile. Once you have activated the IFTTT serivce in Alarmin, open the new IFTTT menu option and paste this value in the Maker Key field.
 
