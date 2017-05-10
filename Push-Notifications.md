@@ -2,10 +2,10 @@
 
 When you use push notifications you will notice they follow a simple pattern that looks like:
 
-> Johns Alarm - Disarming
-> Studio
-> By: Peter
-> Time: 10 May 2017 08:15
+    Johns Alarm - Disarming
+    Studio
+    By: Peter
+    Time: 10 May 2017 08:15
 
 In this case the alarm is called "Johns Alarm". You can change this through you IP module. Simply log into the IP module, go to "Account Configuration" and edit the "Site Name". Its very important to remember that the sitename might be linked to your ParadoxMyHome service, so in some cases it is advisable to NOT change the sitename!
 
