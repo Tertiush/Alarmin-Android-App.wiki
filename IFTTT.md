@@ -9,3 +9,9 @@ The numbers to the end is called your "Maker Key". Alarmin requires this key to 
 Almost ready.... By using you past history of push messages, navigate and select a message that you want to use as a trigger in IFTTT. Give it a custom event name which you will also use in IFTTT to distinguish the event from others. You can add as many as you like, but preferably give them different event names.
 
 Once done save the setting to update the Alarmin server. Now, whenever the Alarmin server receives a push message matching an event you configured, it will use your Maker Key to trigger a corresponding IFTTT recipe. The only thing still outstanding is for you to create IFTTT recipes using the Maker WebHooks channel with your custom event names.
+
+# Tips
+* You can see past IFTTT events by opening the IFTTT menu option and scrolling to the bottom.
+* Each IFTTT event is also sent with 3 values; value1, value2 and value3 representing the three lines as seen in the IFTTT history. You can use these values to further expand the possibilities of your recipes.
+* The response Alarmin's server received from the IFTTT server will also be preserved and displayed for each historic event shown.
+* You will receive a push message each time the IFTTT server detects an error with your Maker channel. Use these messages to correct your IFTTT configuration.
