@@ -15,4 +15,4 @@ The name of the user, Peter in this case, was linked to the particular remote th
 
 # Your push notifications look weird?
 
-Changes are good that you are using an SMTP server configured in your IP module that Alarmin does not understand very well. Gmail's SMTP server works very well with Alarmin. Alternatively you can use Alarmin's own SMTP server - however this will only work if you do not also use the IP module to send emails to your own personal email accounts. A benefit of using Alarmin's SMTP server is that push notification should be received much quicker than using any other SMTP server.
+You are likely using an SMTP server (configured in your IP module) that Alarmin does not understand very well. Gmail's SMTP server works very well with Alarmin. Alternatively you can use Alarmin's own SMTP server - however this will only work if you do not also use the IP module to send emails to your own personal email accounts. A benefit of using Alarmin's SMTP server is that push notification should be received much quicker than using any other SMTP server.
