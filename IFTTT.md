@@ -14,6 +14,6 @@ Once done save the setting to update the Alarmin server. Now, whenever the Alarm
 
 # Tips
 * You can see past IFTTT events by opening the IFTTT menu option and scrolling to the bottom.
-* Each IFTTT event is also sent with 3 values; value1, value2 and value3 representing the three lines as seen in the IFTTT history. You can use these values to further expand the possibilities of your recipes.
+* Each IFTTT event is also sent with 3 values; value1, value2 and value3 representing the three lines as seen in the IFTTT history. You can use these values to further expand the possibilities of your recipes. Note that even if you only trigger an event based on one or two fields, all three values will be included in the IFTTT trigger.
 * The last few responses Alarmin's server received from the IFTTT server will also be preserved and displayed for each historic event shown.
 * You will receive a push message each time the IFTTT server detects an error with your Maker channel. Use these messages to correct your IFTTT configuration.
