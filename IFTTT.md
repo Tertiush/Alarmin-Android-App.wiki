@@ -6,7 +6,9 @@ Register at ifttt.com as a new user. Alarmin uses the "Maker WebHooks" channel. 
 
 The numbers to the end is called your "Maker Key". Alarmin requires this key to integrate with your IFTTT profile. Once you have activated the IFTTT serivce in Alarmin, open the new IFTTT menu option and paste this value in the Maker Key field.
 
-Almost ready.... By using you past history of push messages, navigate and select a message that you want to use as a trigger in IFTTT. Give it a custom event name which you will also use in IFTTT to distinguish the event from others. You can add as many as you like, but preferably give them different event names.
+Almost ready.... By using you past history of push messages, navigate and select a message that you want to use as a trigger in IFTTT. Give it a custom event name which you will also use in IFTTT to distinguish the event from others. You can add as many as you like, but preferably give them different event names. Select the text of the event you'd like to match with, e.g. in the example below the IFTTT event will be triggered if the partition "**Main Alarm**" of alarm "**Koekemoer**" is "**Arming**". The last field (by) is not monitored, therefore this event will be triggered if the partition is armed by anyone.
+
+![](https://github.com/Tertiush/Alarmin-Android-App/blob/master/ifttt_setup1.png)
 
 Once done save the setting to update the Alarmin server. Now, whenever the Alarmin server receives a push message matching an event you configured, it will use your Maker Key to trigger a corresponding IFTTT recipe. The only thing still outstanding is for you to create IFTTT recipes using the Maker WebHooks channel with your custom event names.
 
