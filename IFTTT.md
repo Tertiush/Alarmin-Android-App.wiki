@@ -1,6 +1,9 @@
 # Background
 The IFTTT (If-This-Then-That) service enables integration of your Paradox alarm with other services. Navigate to https://ifttt.com to explore the options. Alarmin only supports integration of push events to IFTTT, so you cannot have the IFTTT service control your alarm.
 
+# Example usage
+You could link your IFTTT events to an Google Drive Excel sheet and save all alarms, arming and disarming events. Then you have a full log available at any time of everything that happened with your alarm! Or link certain events to your smart bulbs via IFTTT, e.g switch on the porch light if the alarm is disarmed, or switch off all lights if the alarm is armed...
+
 # Setup
 Register at ifttt.com as a new user. Alarmin uses the "Maker WebHooks" channel. Once registered at ifttt.com, search for the "Maker WebHooks" channel and add/connect it to your account. Then open it and click on "settings". There you will find your own personal URL - this is unique to you so do not share it with others. The URL will look something like: **maker.ifttt.com/use/ddEh26SaapFwDFF-se0cd_**
 
